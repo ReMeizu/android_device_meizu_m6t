@@ -45,6 +45,6 @@ To build the kernel from source, set `M6_KERNEL_FROM_SOURCE=true`
 (`M6T_defconfig`). The in-tree AArch64 GCC 4.9 is used; if it is missing, set
 an absolute `M6T_KERNEL_CROSS_COMPILE_PREFIX`.
 
-See the [ReMeizu project](https://github.com/nomorecoolnicknames/remeizu) for
+See the [ReMeizu project](https://github.com/ReMeizu) for
 the related device, common and kernel trees. Historical upstream notes are in
 [UPSTREAM_README.md](UPSTREAM_README.md).
