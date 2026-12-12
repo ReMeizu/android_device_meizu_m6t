@@ -40,5 +40,5 @@ breakfast M6T
 brunch M6T
 ```
 
-See the [ReMeizu project](https://github.com/nomorecoolnicknames/remeizu) for
+See the [ReMeizu project](https://github.com/ReMeizu) for
 the related device, common and kernel trees.
