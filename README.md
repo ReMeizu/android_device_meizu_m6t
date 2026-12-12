@@ -26,17 +26,11 @@ Device tree for the Meizu M6T for LineageOS 20.0.
 
 ## Building
 
-Initialize the LineageOS 20.0 sources and add the local manifest from
-[android_local_manifests_meizu](https://github.com/nomorecoolnicknames/android_local_manifests_meizu)
-(branch `lineage-20.0`) to `.repo/local_manifests/`:
-
-```sh
-repo init -u https://github.com/LineageOS/android.git -b lineage-20.0
-repo sync
-source build/envsetup.sh
-breakfast M6T
-brunch M6T
-```
+This is a standalone device tree. There is no complete public LineageOS 20
+manifest for `M6T`. In a LineageOS 20.0 checkout, place this branch at
+`device/meizu/M6T` and supply the matching dependencies below.
+The [public manifests](https://github.com/ReMeizu/android_local_manifests_meizu)
+cover other product configurations.
 
 External inputs:
 
@@ -45,5 +39,13 @@ External inputs:
 - prebuilt kernel at `device/meizu/M6T/prebuilt/Image.gz-dtb`
 - the matching legacy MediaTek framework/HAL adaptations
 
-See the [ReMeizu project](https://github.com/nomorecoolnicknames/remeizu) for
+See the [ReMeizu project](https://github.com/ReMeizu) for
 the related device, common and kernel trees.
+
+After adding the required inputs, build from the Android source root.
+
+```sh
+source build/envsetup.sh
+breakfast M6T
+brunch M6T
+```
