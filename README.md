@@ -26,11 +26,9 @@ Device tree for the Meizu M6T for LineageOS 20.0.
 
 ## Building
 
-This is a standalone device tree. There is no complete public LineageOS 20
-manifest for `M6T`. In a LineageOS 20.0 checkout, place this branch at
-`device/meizu/M6T` and supply the matching dependencies below.
-The [public manifests](https://github.com/ReMeizu/android_local_manifests_meizu)
-cover other product configurations.
+Project members can use [meizu_m6t.xml](https://github.com/ReMeizu/android_local_manifests_meizu/blob/lineage-20.0/meizu_m6t.xml).
+It includes private repositories, so for a public checkout place this branch at
+`device/meizu/M6T` in a LineageOS 20.0 tree and supply the dependencies below.
 
 External inputs:
 
